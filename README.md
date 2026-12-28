@@ -105,6 +105,7 @@ The notebook evaluates the trained models it finds. Without any, it rebuilds the
 
 ## Good to know
 
+- **No `.env` file is needed.** By default, the scripts use the folders `data/`, `outputs/` and `config/` of the repository. To use other folders, create a `.env` file in the main folder and set any of `RAW_DATA`, `DATA_CLEANED`, `OUTPUT_DIR` and `CONFIG_PATH`.
 - **Retrained models will not match the paper digit by digit.** `process.py` shuffles the training cycles without a fixed seed, so expect differences of about the size of the variation between seeds.
 - **Seeds:** 42–44 for all combinations, plus 45–49 for the three that test on CS2_38.
 - **Speed and memory (Table A11):** the notebook reads the stored measurements. To measure again on an idle GPU, set `RECOMPUTE_BENCHMARK = True` in Section 25.
