@@ -1,0 +1,1066 @@
+{
+  "test_35": {
+    "LSTM": {
+      "MSE": {
+        "mean": 0.000429,
+        "std": 5.2e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.02052,
+        "std": 0.001358,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.013125,
+        "std": 0.000443,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.987902,
+        "std": 0.001454,
+        "n_seeds": 3
+      }
+    },
+    "GRU": {
+      "MSE": {
+        "mean": 0.000494,
+        "std": 3.4e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.021759,
+        "std": 0.000548,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.012655,
+        "std": 0.000495,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.98607,
+        "std": 0.000977,
+        "n_seeds": 3
+      }
+    },
+    "Transformer": {
+      "MSE": {
+        "mean": 0.001282,
+        "std": 0.000493,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.034447,
+        "std": 0.005472,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.026065,
+        "std": 0.003496,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.963846,
+        "std": 0.013907,
+        "n_seeds": 3
+      }
+    },
+    "Mamba": {
+      "MSE": {
+        "mean": 0.000375,
+        "std": 5e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.018845,
+        "std": 0.001496,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.012065,
+        "std": 0.001703,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.989429,
+        "std": 0.001405,
+        "n_seeds": 3
+      }
+    },
+    "Mamba with attention": {
+      "MSE": {
+        "mean": 0.00036,
+        "std": 2.1e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.018574,
+        "std": 0.000642,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.012225,
+        "std": 0.000893,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.98985,
+        "std": 0.000605,
+        "n_seeds": 3
+      }
+    },
+    "Mamba Dual State": {
+      "MSE": {
+        "mean": 0.000541,
+        "std": 5.2e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.023116,
+        "std": 0.001093,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.015089,
+        "std": 0.000568,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.984744,
+        "std": 0.001463,
+        "n_seeds": 3
+      }
+    },
+    "Mamba Dual State Separable": {
+      "MSE": {
+        "mean": 0.000585,
+        "std": 8.4e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.024037,
+        "std": 0.001753,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.016001,
+        "std": 0.002313,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.983493,
+        "std": 0.002382,
+        "n_seeds": 3
+      }
+    },
+    "Mamba Latent Graph": {
+      "MSE": {
+        "mean": 0.00052,
+        "std": 2.2e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.022675,
+        "std": 0.000458,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.015023,
+        "std": 0.000209,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.985337,
+        "std": 0.000627,
+        "n_seeds": 3
+      }
+    },
+    "Mamba Graph": {
+      "MSE": {
+        "mean": 0.000529,
+        "std": 8e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.022849,
+        "std": 0.001584,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.016091,
+        "std": 0.001664,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.985083,
+        "std": 0.002255,
+        "n_seeds": 3
+      }
+    },
+    "Per-channel GRU": {
+      "MSE": {
+        "mean": 0.00032,
+        "std": 4.2e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.017658,
+        "std": 0.001043,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.011627,
+        "std": 0.000368,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.990964,
+        "std": 0.001187,
+        "n_seeds": 3
+      }
+    },
+    "Per-channel LSTM": {
+      "MSE": {
+        "mean": 0.000381,
+        "std": 6.4e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.019254,
+        "std": 0.001903,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.011562,
+        "std": 0.000917,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.989257,
+        "std": 0.001797,
+        "n_seeds": 3
+      }
+    },
+    "Per-channel Mamba (R scalar)": {
+      "MSE": {
+        "mean": 0.001003,
+        "std": 8.6e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.031112,
+        "std": 0.001362,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.015978,
+        "std": 0.000879,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.971714,
+        "std": 0.00242,
+        "n_seeds": 3
+      }
+    }
+  },
+  "test_36": {
+    "LSTM": {
+      "MSE": {
+        "mean": 0.000963,
+        "std": 9.9e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.028851,
+        "std": 0.001692,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.021669,
+        "std": 0.001831,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.986759,
+        "std": 0.001354,
+        "n_seeds": 3
+      }
+    },
+    "GRU": {
+      "MSE": {
+        "mean": 0.000912,
+        "std": 8.4e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.029122,
+        "std": 0.001337,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.02223,
+        "std": 0.001077,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.98747,
+        "std": 0.001147,
+        "n_seeds": 3
+      }
+    },
+    "Transformer": {
+      "MSE": {
+        "mean": 0.001462,
+        "std": 0.000288,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.036977,
+        "std": 0.003402,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.028063,
+        "std": 0.00345,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.979907,
+        "std": 0.003956,
+        "n_seeds": 3
+      }
+    },
+    "Mamba": {
+      "MSE": {
+        "mean": 0.000878,
+        "std": 0.000119,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.028591,
+        "std": 0.002227,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.021003,
+        "std": 0.001785,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.987934,
+        "std": 0.001636,
+        "n_seeds": 3
+      }
+    },
+    "Mamba with attention": {
+      "MSE": {
+        "mean": 0.000986,
+        "std": 0.000109,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.029901,
+        "std": 0.001836,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.022384,
+        "std": 0.001792,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.986458,
+        "std": 0.001493,
+        "n_seeds": 3
+      }
+    },
+    "Mamba Dual State": {
+      "MSE": {
+        "mean": 0.001013,
+        "std": 0.000131,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.03024,
+        "std": 0.001468,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.022859,
+        "std": 0.001033,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.986075,
+        "std": 0.001805,
+        "n_seeds": 3
+      }
+    },
+    "Mamba Dual State Separable": {
+      "MSE": {
+        "mean": 0.000985,
+        "std": 0.000109,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.030291,
+        "std": 0.001636,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.022437,
+        "std": 0.001797,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.986468,
+        "std": 0.001492,
+        "n_seeds": 3
+      }
+    },
+    "Mamba Latent Graph": {
+      "MSE": {
+        "mean": 0.000902,
+        "std": 0.00019,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.02909,
+        "std": 0.002983,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.021796,
+        "std": 0.002125,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.9876,
+        "std": 0.002612,
+        "n_seeds": 3
+      }
+    },
+    "Mamba Graph": {
+      "MSE": {
+        "mean": 0.000795,
+        "std": 2.6e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.027055,
+        "std": 0.000487,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.020523,
+        "std": 0.000697,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.989069,
+        "std": 0.000365,
+        "n_seeds": 3
+      }
+    },
+    "Per-channel GRU": {
+      "MSE": {
+        "mean": 0.000688,
+        "std": 6.3e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.02524,
+        "std": 0.000759,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.019269,
+        "std": 0.000516,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.990536,
+        "std": 0.000863,
+        "n_seeds": 3
+      }
+    },
+    "Per-channel LSTM": {
+      "MSE": {
+        "mean": 0.00079,
+        "std": 0.000147,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.026363,
+        "std": 0.00284,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.018547,
+        "std": 0.002653,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.989146,
+        "std": 0.002015,
+        "n_seeds": 3
+      }
+    },
+    "Per-channel Mamba (R scalar)": {
+      "MSE": {
+        "mean": 0.001927,
+        "std": 7.9e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.040453,
+        "std": 0.001007,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.022494,
+        "std": 0.000904,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.973524,
+        "std": 0.001084,
+        "n_seeds": 3
+      }
+    }
+  },
+  "test_37": {
+    "LSTM": {
+      "MSE": {
+        "mean": 0.000463,
+        "std": 2.9e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.020266,
+        "std": 0.000923,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.014575,
+        "std": 0.000743,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.991939,
+        "std": 0.000517,
+        "n_seeds": 3
+      }
+    },
+    "GRU": {
+      "MSE": {
+        "mean": 0.000489,
+        "std": 3.1e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.021149,
+        "std": 0.000767,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.016357,
+        "std": 0.000747,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.99149,
+        "std": 0.000534,
+        "n_seeds": 3
+      }
+    },
+    "Transformer": {
+      "MSE": {
+        "mean": 0.000744,
+        "std": 7.1e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.026994,
+        "std": 0.001265,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.020477,
+        "std": 0.000947,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.987042,
+        "std": 0.001242,
+        "n_seeds": 3
+      }
+    },
+    "Mamba": {
+      "MSE": {
+        "mean": 0.000519,
+        "std": 0.000126,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.021689,
+        "std": 0.00233,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.015353,
+        "std": 0.002536,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.990973,
+        "std": 0.00221,
+        "n_seeds": 3
+      }
+    },
+    "Mamba with attention": {
+      "MSE": {
+        "mean": 0.000473,
+        "std": 1.7e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.020344,
+        "std": 0.000579,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.014801,
+        "std": 0.000193,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.991767,
+        "std": 0.000299,
+        "n_seeds": 3
+      }
+    },
+    "Mamba Dual State": {
+      "MSE": {
+        "mean": 0.000558,
+        "std": 8.6e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.022928,
+        "std": 0.001607,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.016362,
+        "std": 0.001278,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.990294,
+        "std": 0.001505,
+        "n_seeds": 3
+      }
+    },
+    "Mamba Dual State Separable": {
+      "MSE": {
+        "mean": 0.000526,
+        "std": 5.3e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.02266,
+        "std": 0.001072,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.01683,
+        "std": 0.000514,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.990841,
+        "std": 0.000921,
+        "n_seeds": 3
+      }
+    },
+    "Mamba Latent Graph": {
+      "MSE": {
+        "mean": 0.000523,
+        "std": 2.4e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.022355,
+        "std": 0.000502,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.016505,
+        "std": 0.000653,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.9909,
+        "std": 0.000407,
+        "n_seeds": 3
+      }
+    },
+    "Mamba Graph": {
+      "MSE": {
+        "mean": 0.000464,
+        "std": 6e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.020918,
+        "std": 0.001314,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.014933,
+        "std": 0.000911,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.991913,
+        "std": 0.001048,
+        "n_seeds": 3
+      }
+    },
+    "Per-channel GRU": {
+      "MSE": {
+        "mean": 0.000413,
+        "std": 6.4e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.01948,
+        "std": 0.001664,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.013519,
+        "std": 0.001018,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.99282,
+        "std": 0.001109,
+        "n_seeds": 3
+      }
+    },
+    "Per-channel LSTM": {
+      "MSE": {
+        "mean": 0.000345,
+        "std": 5.2e-05,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.017583,
+        "std": 0.001218,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.012183,
+        "std": 0.000893,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.994,
+        "std": 0.000906,
+        "n_seeds": 3
+      }
+    },
+    "Per-channel Mamba (R scalar)": {
+      "MSE": {
+        "mean": 0.00081,
+        "std": 0.000153,
+        "n_seeds": 3
+      },
+      "RMSE": {
+        "mean": 0.025767,
+        "std": 0.002176,
+        "n_seeds": 3
+      },
+      "MAE": {
+        "mean": 0.014266,
+        "std": 0.000536,
+        "n_seeds": 3
+      },
+      "R2": {
+        "mean": 0.985891,
+        "std": 0.002666,
+        "n_seeds": 3
+      }
+    }
+  },
+  "test_38": {
+    "LSTM": {
+      "MSE": {
+        "mean": 0.00913,
+        "std": 0.000588,
+        "n_seeds": 8
+      },
+      "RMSE": {
+        "mean": 0.095064,
+        "std": 0.003144,
+        "n_seeds": 8
+      },
+      "MAE": {
+        "mean": 0.041036,
+        "std": 0.001032,
+        "n_seeds": 8
+      },
+      "R2": {
+        "mean": 0.76841,
+        "std": 0.014911,
+        "n_seeds": 8
+      }
+    },
+    "GRU": {
+      "MSE": {
+        "mean": 0.010054,
+        "std": 0.002735,
+        "n_seeds": 8
+      },
+      "RMSE": {
+        "mean": 0.098597,
+        "std": 0.013891,
+        "n_seeds": 8
+      },
+      "MAE": {
+        "mean": 0.043238,
+        "std": 0.004876,
+        "n_seeds": 8
+      },
+      "R2": {
+        "mean": 0.74498,
+        "std": 0.069381,
+        "n_seeds": 8
+      }
+    },
+    "Transformer": {
+      "MSE": {
+        "mean": 0.016142,
+        "std": 0.01257,
+        "n_seeds": 8
+      },
+      "RMSE": {
+        "mean": 0.112996,
+        "std": 0.042259,
+        "n_seeds": 8
+      },
+      "MAE": {
+        "mean": 0.054293,
+        "std": 0.015294,
+        "n_seeds": 8
+      },
+      "R2": {
+        "mean": 0.590564,
+        "std": 0.318837,
+        "n_seeds": 8
+      }
+    },
+    "Mamba": {
+      "MSE": {
+        "mean": 0.010574,
+        "std": 0.00273,
+        "n_seeds": 8
+      },
+      "RMSE": {
+        "mean": 0.100378,
+        "std": 0.014572,
+        "n_seeds": 8
+      },
+      "MAE": {
+        "mean": 0.04284,
+        "std": 0.004321,
+        "n_seeds": 8
+      },
+      "R2": {
+        "mean": 0.731786,
+        "std": 0.069231,
+        "n_seeds": 8
+      }
+    },
+    "Mamba with attention": {
+      "MSE": {
+        "mean": 0.027144,
+        "std": 0.00608,
+        "n_seeds": 8
+      },
+      "RMSE": {
+        "mean": 0.163612,
+        "std": 0.019209,
+        "n_seeds": 8
+      },
+      "MAE": {
+        "mean": 0.062894,
+        "std": 0.00602,
+        "n_seeds": 8
+      },
+      "R2": {
+        "mean": 0.311488,
+        "std": 0.154213,
+        "n_seeds": 8
+      }
+    },
+    "Mamba Dual State": {
+      "MSE": {
+        "mean": 0.006235,
+        "std": 0.000934,
+        "n_seeds": 8
+      },
+      "RMSE": {
+        "mean": 0.077602,
+        "std": 0.005874,
+        "n_seeds": 8
+      },
+      "MAE": {
+        "mean": 0.037492,
+        "std": 0.002463,
+        "n_seeds": 8
+      },
+      "R2": {
+        "mean": 0.841865,
+        "std": 0.023684,
+        "n_seeds": 8
+      }
+    },
+    "Mamba Dual State Separable": {
+      "MSE": {
+        "mean": 0.005299,
+        "std": 0.001675,
+        "n_seeds": 8
+      },
+      "RMSE": {
+        "mean": 0.071048,
+        "std": 0.012064,
+        "n_seeds": 8
+      },
+      "MAE": {
+        "mean": 0.034905,
+        "std": 0.004556,
+        "n_seeds": 8
+      },
+      "R2": {
+        "mean": 0.865595,
+        "std": 0.042482,
+        "n_seeds": 8
+      }
+    },
+    "Mamba Latent Graph": {
+      "MSE": {
+        "mean": 0.008126,
+        "std": 0.001237,
+        "n_seeds": 8
+      },
+      "RMSE": {
+        "mean": 0.089066,
+        "std": 0.0072,
+        "n_seeds": 8
+      },
+      "MAE": {
+        "mean": 0.041459,
+        "std": 0.001898,
+        "n_seeds": 8
+      },
+      "R2": {
+        "mean": 0.793902,
+        "std": 0.031392,
+        "n_seeds": 8
+      }
+    },
+    "Mamba Graph": {
+      "MSE": {
+        "mean": 0.001889,
+        "std": 0.000788,
+        "n_seeds": 8
+      },
+      "RMSE": {
+        "mean": 0.042,
+        "std": 0.008776,
+        "n_seeds": 8
+      },
+      "MAE": {
+        "mean": 0.024409,
+        "std": 0.00456,
+        "n_seeds": 8
+      },
+      "R2": {
+        "mean": 0.952081,
+        "std": 0.019996,
+        "n_seeds": 8
+      }
+    },
+    "Per-channel GRU": {
+      "MSE": {
+        "mean": 0.001492,
+        "std": 0.000414,
+        "n_seeds": 8
+      },
+      "RMSE": {
+        "mean": 0.037238,
+        "std": 0.004161,
+        "n_seeds": 8
+      },
+      "MAE": {
+        "mean": 0.019321,
+        "std": 0.002319,
+        "n_seeds": 8
+      },
+      "R2": {
+        "mean": 0.962159,
+        "std": 0.010495,
+        "n_seeds": 8
+      }
+    },
+    "Per-channel LSTM": {
+      "MSE": {
+        "mean": 0.001961,
+        "std": 0.001063,
+        "n_seeds": 8
+      },
+      "RMSE": {
+        "mean": 0.042145,
+        "std": 0.010725,
+        "n_seeds": 8
+      },
+      "MAE": {
+        "mean": 0.020106,
+        "std": 0.006389,
+        "n_seeds": 8
+      },
+      "R2": {
+        "mean": 0.950262,
+        "std": 0.026974,
+        "n_seeds": 8
+      }
+    },
+    "Per-channel Mamba (R scalar)": {
+      "MSE": {
+        "mean": 0.001484,
+        "std": 0.000753,
+        "n_seeds": 8
+      },
+      "RMSE": {
+        "mean": 0.036719,
+        "std": 0.007029,
+        "n_seeds": 8
+      },
+      "MAE": {
+        "mean": 0.020213,
+        "std": 0.003023,
+        "n_seeds": 8
+      },
+      "R2": {
+        "mean": 0.962359,
+        "std": 0.019087,
+        "n_seeds": 8
+      }
+    }
+  }
+}

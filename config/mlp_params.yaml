@@ -1,0 +1,45 @@
+# Simple baseline: an MLP on the flattened 128 x 3 input. Shared recipe (as gru_params.yaml).
+experiment:
+  name: "MLP_SOH_Estimation"
+
+paths:
+  save_dir: "trained_models/manual"
+  save_dir_optim: "trained_models/optuna"
+
+split_method:
+  approach: "2_1_1"
+
+model:
+  name: "MLP"
+  input_size: 3
+  seq_len: 128
+  hidden: [640, 384]   # 384 -> 640 -> 384, then the shared head
+  dropout: 0.1
+  reg_layers: 2
+  reg_neurons: 64
+
+training:
+  epochs: 500
+  batch_size: 32
+  patience: 100 
+  accumulation_steps: 4
+  max_norm: 1
+  use_compile: true
+  use_amp: false
+
+
+loss:
+  type: "HuberLoss"
+  delta: 1.0
+
+optimizer:
+  type: "AdamW" 
+  learning_rate: 1.0e-3
+  weight_decay: 1.0e-3
+
+scheduler:
+  type: "ReduceLROnPlateau"
+  T_max: 700
+  eta_min: 1.0e-7  # not used: scripts/train.py builds ReduceLROnPlateau from factor and patience only (no floor); T_max is not used either
+  factor: 0.5
+  patience: 25

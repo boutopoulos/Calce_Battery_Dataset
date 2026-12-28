@@ -1,0 +1,46 @@
+# Simple baseline: a residual dilated 1D CNN with mean pooling. Shared recipe (as gru_params.yaml).
+experiment:
+  name: "CNN1d_SOH_Estimation"
+
+paths:
+  save_dir: "trained_models/manual"
+  save_dir_optim: "trained_models/optuna"
+
+split_method:
+  approach: "2_1_1"
+
+model:
+  name: "CNN1d"
+  input_size: 3
+  channels_conv: 176   # width of every conv layer
+  kernel: 5
+  dilations: [1, 2, 4, 8]
+  dropout: 0.1
+  reg_layers: 2
+  reg_neurons: 64
+
+training:
+  epochs: 500
+  batch_size: 32
+  patience: 100 
+  accumulation_steps: 4
+  max_norm: 1
+  use_compile: true
+  use_amp: false
+
+
+loss:
+  type: "HuberLoss"
+  delta: 1.0
+
+optimizer:
+  type: "AdamW" 
+  learning_rate: 1.0e-3
+  weight_decay: 1.0e-3
+
+scheduler:
+  type: "ReduceLROnPlateau"
+  T_max: 700
+  eta_min: 1.0e-7  # not used: scripts/train.py builds ReduceLROnPlateau from factor and patience only (no floor); T_max is not used either
+  factor: 0.5
+  patience: 25

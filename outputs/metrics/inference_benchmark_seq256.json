@@ -1,0 +1,256 @@
+{
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "torch": "2.13.0+cu130",
+    "cuda": "13.0",
+    "mamba_ssm": "2.3.1",
+    "causal_conv1d": "1.7.0",
+    "triton": "3.7.1",
+    "python": "3.10.12",
+    "gpu_utilization_at_start_pct": 1,
+    "gpu_memory_used_at_start_mib": 1019
+  },
+  "settings": {
+    "seq_len": 256,
+    "n_channels": 3,
+    "dtype": "float32",
+    "mode": "eval + inference_mode",
+    "warmup": 100,
+    "iters": 1000,
+    "timer": "CUDA events around one forward pass"
+  },
+  "models": {
+    "mamba_graph_params_nograph": {
+      "model": "Mamba_graph",
+      "parameters": 534409,
+      "weights_mib": 2.04,
+      "runs": [
+        {
+          "batch_size": 1,
+          "latency_ms_median": 3.9608,
+          "latency_ms_p10": 3.9259,
+          "latency_ms_p90": 4.1949,
+          "latency_ms_mean": 4.0182,
+          "latency_ms_per_cycle": 3.96082,
+          "cycles_per_second": 252.5,
+          "peak_memory_mib": 36.14,
+          "peak_memory_above_weights_mib": 2.07
+        },
+        {
+          "batch_size": 32,
+          "latency_ms_median": 3.9534,
+          "latency_ms_p10": 3.921,
+          "latency_ms_p90": 4.2163,
+          "latency_ms_mean": 4.0194,
+          "latency_ms_per_cycle": 0.12354,
+          "cycles_per_second": 8094.4,
+          "peak_memory_mib": 100.35,
+          "peak_memory_above_weights_mib": 66.19
+        }
+      ]
+    },
+    "mamba_params": {
+      "model": "Mamba",
+      "parameters": 481905,
+      "weights_mib": 1.84,
+      "runs": [
+        {
+          "batch_size": 1,
+          "latency_ms_median": 1.3945,
+          "latency_ms_p10": 1.3714,
+          "latency_ms_p90": 1.4224,
+          "latency_ms_mean": 1.4002,
+          "latency_ms_per_cycle": 1.39453,
+          "cycles_per_second": 717.1,
+          "peak_memory_mib": 35.86,
+          "peak_memory_above_weights_mib": 2.01
+        },
+        {
+          "batch_size": 32,
+          "latency_ms_median": 1.369,
+          "latency_ms_p10": 1.3579,
+          "latency_ms_p90": 1.3966,
+          "latency_ms_mean": 1.3811,
+          "latency_ms_per_cycle": 0.04278,
+          "cycles_per_second": 23375.1,
+          "peak_memory_mib": 98.35,
+          "peak_memory_above_weights_mib": 64.41
+        }
+      ]
+    },
+    "mamba_joint_params": {
+      "model": "Mamba_graph",
+      "parameters": 550001,
+      "weights_mib": 2.1,
+      "runs": [
+        {
+          "batch_size": 1,
+          "latency_ms_median": 1.3795,
+          "latency_ms_p10": 1.3685,
+          "latency_ms_p90": 1.4007,
+          "latency_ms_mean": 1.3862,
+          "latency_ms_per_cycle": 1.37952,
+          "cycles_per_second": 724.9,
+          "peak_memory_mib": 36.5,
+          "peak_memory_above_weights_mib": 2.39
+        },
+        {
+          "batch_size": 32,
+          "latency_ms_median": 1.3578,
+          "latency_ms_p10": 1.346,
+          "latency_ms_p90": 1.4062,
+          "latency_ms_mean": 1.3687,
+          "latency_ms_per_cycle": 0.04243,
+          "cycles_per_second": 23568.2,
+          "peak_memory_mib": 110.61,
+          "peak_memory_above_weights_mib": 76.41
+        }
+      ]
+    },
+    "mamba_joint_wide_params": {
+      "model": "Mamba_graph",
+      "parameters": 1117705,
+      "weights_mib": 4.26,
+      "runs": [
+        {
+          "batch_size": 1,
+          "latency_ms_median": 1.3853,
+          "latency_ms_p10": 1.3714,
+          "latency_ms_p90": 1.4535,
+          "latency_ms_mean": 1.4023,
+          "latency_ms_per_cycle": 1.38528,
+          "cycles_per_second": 721.9,
+          "peak_memory_mib": 39.61,
+          "peak_memory_above_weights_mib": 3.33
+        },
+        {
+          "batch_size": 32,
+          "latency_ms_median": 1.3838,
+          "latency_ms_p10": 1.3698,
+          "latency_ms_p90": 1.5026,
+          "latency_ms_mean": 1.418,
+          "latency_ms_per_cycle": 0.04324,
+          "cycles_per_second": 23125.4,
+          "peak_memory_mib": 142.96,
+          "peak_memory_above_weights_mib": 106.59
+        }
+      ]
+    },
+    "gru_perchannel_params": {
+      "model": "PerChannel_GRU",
+      "parameters": 500663,
+      "weights_mib": 1.91,
+      "runs": [
+        {
+          "batch_size": 1,
+          "latency_ms_median": 1.6726,
+          "latency_ms_p10": 1.6583,
+          "latency_ms_p90": 1.6927,
+          "latency_ms_mean": 1.6734,
+          "latency_ms_per_cycle": 1.67256,
+          "cycles_per_second": 597.9,
+          "peak_memory_mib": 52.37,
+          "peak_memory_above_weights_mib": 18.45
+        },
+        {
+          "batch_size": 32,
+          "latency_ms_median": 2.1347,
+          "latency_ms_p10": 2.0828,
+          "latency_ms_p90": 2.1487,
+          "latency_ms_mean": 2.1328,
+          "latency_ms_per_cycle": 0.06671,
+          "cycles_per_second": 14990.7,
+          "peak_memory_mib": 114.47,
+          "peak_memory_above_weights_mib": 80.46
+        }
+      ]
+    },
+    "lstm_perchannel_params": {
+      "model": "PerChannel_LSTM",
+      "parameters": 510779,
+      "weights_mib": 1.95,
+      "runs": [
+        {
+          "batch_size": 1,
+          "latency_ms_median": 1.339,
+          "latency_ms_p10": 1.3316,
+          "latency_ms_p90": 1.3536,
+          "latency_ms_mean": 1.3414,
+          "latency_ms_per_cycle": 1.33901,
+          "cycles_per_second": 746.8,
+          "peak_memory_mib": 52.79,
+          "peak_memory_above_weights_mib": 18.83
+        },
+        {
+          "batch_size": 32,
+          "latency_ms_median": 1.6386,
+          "latency_ms_p10": 1.6312,
+          "latency_ms_p90": 1.648,
+          "latency_ms_mean": 1.6374,
+          "latency_ms_per_cycle": 0.05121,
+          "cycles_per_second": 19528.8,
+          "peak_memory_mib": 134.14,
+          "peak_memory_above_weights_mib": 100.09
+        }
+      ]
+    },
+    "gru_params": {
+      "model": "GRU",
+      "parameters": 500369,
+      "weights_mib": 1.91,
+      "runs": [
+        {
+          "batch_size": 1,
+          "latency_ms_median": 0.7722,
+          "latency_ms_p10": 0.7678,
+          "latency_ms_p90": 0.7808,
+          "latency_ms_mean": 0.7743,
+          "latency_ms_per_cycle": 0.77216,
+          "cycles_per_second": 1295.1,
+          "peak_memory_mib": 54.41,
+          "peak_memory_above_weights_mib": 20.49
+        },
+        {
+          "batch_size": 32,
+          "latency_ms_median": 0.9066,
+          "latency_ms_p10": 0.9004,
+          "latency_ms_p90": 0.9148,
+          "latency_ms_mean": 0.9083,
+          "latency_ms_per_cycle": 0.02833,
+          "cycles_per_second": 35297.0,
+          "peak_memory_mib": 154.02,
+          "peak_memory_above_weights_mib": 120.01
+        }
+      ]
+    },
+    "lstm_params": {
+      "model": "LSTM",
+      "parameters": 505289,
+      "weights_mib": 1.93,
+      "runs": [
+        {
+          "batch_size": 1,
+          "latency_ms_median": 1.4066,
+          "latency_ms_p10": 1.3684,
+          "latency_ms_p90": 1.4132,
+          "latency_ms_mean": 1.4059,
+          "latency_ms_per_cycle": 1.40659,
+          "cycles_per_second": 710.9,
+          "peak_memory_mib": 55.03,
+          "peak_memory_above_weights_mib": 21.1
+        },
+        {
+          "batch_size": 32,
+          "latency_ms_median": 1.538,
+          "latency_ms_p10": 1.536,
+          "latency_ms_p90": 1.5441,
+          "latency_ms_mean": 1.5395,
+          "latency_ms_per_cycle": 0.04806,
+          "cycles_per_second": 20806.0,
+          "peak_memory_mib": 186.25,
+          "peak_memory_above_weights_mib": 152.22
+        }
+      ]
+    }
+  }
+}

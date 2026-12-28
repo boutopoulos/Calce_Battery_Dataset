@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+# downloaded or rebuilt by the commands of the README
+/data/
+/outputs/trained_models/
+/outputs/logs/
+/outputs/mlflow/
+/outputs/analysis/*.pkl

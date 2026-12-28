@@ -1,0 +1,49 @@
+experiment:
+    name: "Transformer_SOH_Estimation"
+
+paths:
+
+  save_dir: "trained_models/manual"
+  save_dir_optim: "trained_models/optuna"
+
+split_method:
+  approach: "2_1_1"  # 2_1_1 or 70%_20%_10%
+
+model:
+  name: "Transformer"
+  input_size: 3
+  d_model: 128
+  n_head: 4
+  num_layers: 4
+  dim_feedforward: 256
+  dropout: 0.1
+  reg_layers: 2
+  reg_neurons: 64
+  pool: 'mean'   # 'mean' | 'cls' | 'last'
+
+
+training:
+  epochs: 500
+  batch_size: 32
+  patience: 100 
+  accumulation_steps: 4
+  max_norm: 1
+  use_amp: false
+  use_compile: true
+
+  
+loss:
+  type: "HuberLoss"
+  delta: 1.0
+
+optimizer:
+  type: "AdamW" 
+  learning_rate: 1.0e-5
+  weight_decay: 1.0e-3
+
+scheduler:
+  type: "WarmUpCosineSchedule" 
+  T_max: 500
+  eta_min: 1.0e-6  # not used: scripts/train.py does not pass eta_min to WarmUpCosineSchedule, so the rate decays to 0
+  warmup_steps: 50  # ~10% of 500 epochs (scheduler steps per epoch; T_max = epochs = 500)
+  patience: 25

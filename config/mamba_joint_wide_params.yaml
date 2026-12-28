@@ -1,0 +1,57 @@
+experiment:
+  name: 'Mamba_JointWide_SOH_Estimation'
+
+
+paths:
+  save_dir: "trained_models/manual_joint_wide"
+  save_dir_optim: "trained_models/optuna"
+
+
+split_method:
+  approach: "2_1_1"  # 2_1_1 or 70_20_10
+
+
+model:
+  name: "Mamba_graph"
+  input_size: 3
+  d_model: 192          # joint stream width; width-matched: same total width and readout dim (192) as the per-channel model, 1.12M params
+  n_layers: 4
+  d_state: 128
+  d_conv: 4
+  expand: 2
+  headdim: 64          # Mamba2 default; d_inner = expand*d must be divisible by it
+  chunk_size: 256      # Mamba2 default
+  dropout: 0.1
+  attn_type: None  # None, dot, general, additive
+  reg_layers: 2
+  reg_neurons: 64
+  use_pooling: True
+  use_graph: false
+  channel_mode: joint   # controlled comparison: ONE Mamba2 stream over V, I, R together.
+                        # Same block, state size (N=128), init, dropout, pooling and head as the
+                        # per-channel model (mamba_graph_params_nograph.yaml); only the channel
+                        # separation differs.
+
+training:
+  epochs: 500
+  batch_size: 32
+  patience: 100
+  accumulation_steps: 4
+  max_norm: 1
+  use_amp: False
+
+loss:
+  type: "HuberLoss"
+  delta: 1.0
+
+optimizer:
+  type: "AdamW"
+  learning_rate: 1e-3
+  weight_decay: 1.0e-3
+
+scheduler:
+  type: "ReduceLROnPlateau"
+  T_max: 300
+  eta_min: 1.0e-6  # not used: scripts/train.py builds ReduceLROnPlateau from factor and patience only (no floor); T_max is not used either
+  factor: 0.5
+  patience: 25

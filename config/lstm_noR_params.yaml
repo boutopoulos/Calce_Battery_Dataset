@@ -1,0 +1,55 @@
+# LSTM retrained on voltage and current only (no resistance
+# channel). The model picks channels [0, 1] from the full input
+# (src/models/channel_select.py); everything else is as in lstm_params.yaml.
+experiment:
+    name: "LSTM_noR_SOH_Estimation"
+
+paths:
+
+  save_dir: "trained_models/manual_noR"
+  save_dir_optim: "trained_models/optuna"
+
+
+
+split_method:
+  approach: "batch_35_36__val_37__test_38"
+
+
+model:
+  name: "LSTM"
+  input_size: 2
+  channels: [0, 1]     # V, I
+  hidden_size: 110
+  num_layers: 2
+  dropout: 0.1
+  reg_layers: 2
+  reg_neurons: 64
+  bidirectional: True # True or False
+  attn_type: None  # None, dot, general, additive
+  skip_connections: False
+  use_pooling: True
+
+training:
+  epochs: 500
+  batch_size: 32
+  patience: 100 
+  accumulation_steps: 4
+  max_norm: 1
+  use_compile: true
+  use_amp: false
+
+loss:
+  type: "HuberLoss"
+  delta: 1.0
+
+optimizer:
+  type: "AdamW" 
+  learning_rate: 1.0e-3
+  weight_decay: 1.0e-3
+
+scheduler:
+  type: "ReduceLROnPlateau"
+  T_max: 700
+  eta_min: 1.0e-7  # not used: scripts/train.py builds ReduceLROnPlateau from factor and patience only (no floor); T_max is not used either
+  factor: 0.5
+  patience: 25
